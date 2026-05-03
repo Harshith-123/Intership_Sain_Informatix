@@ -1,0 +1,155 @@
+/* =============================================
+   GLOBAL SHARED STYLES - IELTS Coaching Center
+   ============================================= */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body { font-family: 'Nunito', sans-serif; background: #f8f9fa; }
+
+/* ---- Page Hero Banner ---- */
+.page-hero {
+    margin-top: 80px;
+    padding: 70px 0 50px;
+    text-align: center;
+    position: relative;
+    background: linear-gradient(135deg, rgba(193,32,38,0.93) 0%, rgba(0,0,0,0.88) 100%), url('../image/education-548105_1920.jpg') center/cover no-repeat;
+}
+.page-hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: #fff;
+    padding: 5px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+.page-hero h1 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #fff;
+    margin: 8px 0 10px;
+    font-family: 'Nunito', sans-serif;
+}
+.page-hero p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.8);
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+.page-hero .breadcrumb {
+    display: inline-flex;
+    background: rgba(255,255,255,0.12);
+    border-radius: 30px;
+    padding: 7px 20px;
+    margin: 0;
+    float: none;
+    margin-top: 0;
+}
+.page-hero .breadcrumb li,
+.page-hero .breadcrumb li a { color: rgba(255,255,255,0.8); font-size: 13px; }
+.page-hero .breadcrumb li.active { color: #fff; font-weight: 700; }
+.page-hero .breadcrumb > li + li:before { color: rgba(255,255,255,0.5); }
+
+/* ---- Sidebar Registration Card ---- */
+.sidebar-sticky { position: sticky; top: 90px; }
+
+.reg-card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+    overflow: hidden;
+    margin-bottom: 22px;
+}
+.reg-card-header {
+    background: linear-gradient(135deg, #C12026, #8b0000);
+    padding: 25px 20px;
+    text-align: center;
+    color: #fff;
+}
+.reg-card-header i { font-size: 28px; margin-bottom: 8px; display: block; }
+.reg-card-header h4 { font-size: 19px; font-weight: 800; margin: 0 0 4px; font-family: 'Nunito', sans-serif; }
+.reg-card-header p { font-size: 13px; color: rgba(255,255,255,0.8); margin: 0; }
+.reg-card-body { padding: 20px; }
+
+.form-group-custom { position: relative; margin-bottom: 13px; }
+.form-group-custom i {
+    position: absolute; left: 13px; top: 50%;
+    transform: translateY(-50%); color: #C12026; font-size: 13px;
+}
+.form-group-custom input {
+    width: 100%; height: 42px;
+    border: 1.5px solid #e8e8e8; border-radius: 8px;
+    padding: 0 12px 0 36px; font-size: 13px; color: #333;
+    transition: border-color .3s, box-shadow .3s; outline: none;
+    font-family: 'Nunito', sans-serif;
+}
+.form-group-custom input:focus {
+    border-color: #C12026;
+    box-shadow: 0 0 0 3px rgba(193,32,38,0.1);
+}
+.reg-submit-btn {
+    width: 100%; padding: 12px;
+    background: linear-gradient(135deg, #C12026, #8b0000);
+    border: none; border-radius: 8px; color: #fff;
+    font-size: 15px; font-weight: 700; cursor: pointer;
+    transition: opacity .3s, transform .2s;
+    font-family: 'Nunito', sans-serif; margin-top: 4px;
+}
+.reg-submit-btn:hover { opacity: .88; transform: translateY(-1px); }
+
+/* ---- Why Choose Us Card ---- */
+.why-card {
+    background: #fff; border-radius: 14px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    padding: 20px; margin-bottom: 22px;
+}
+.why-card h4 { font-size: 16px; font-weight: 700; color: #222; margin: 0 0 14px; }
+.why-card h4 i { color: #C12026; margin-right: 6px; }
+.why-list { list-style: none; padding: 0; margin: 0; }
+.why-list li {
+    padding: 8px 0; border-bottom: 1px solid #f5f5f5;
+    font-size: 13px; color: #444; font-weight: 600;
+}
+.why-list li:last-child { border-bottom: none; }
+.why-list li i { color: #C12026; margin-right: 7px; }
+
+/* ---- Info Cards ---- */
+.info-card {
+    background: #fff; border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    padding: 22px; margin-bottom: 20px;
+    display: flex; gap: 16px;
+    transition: box-shadow .3s, transform .3s;
+}
+.info-card:hover { box-shadow: 0 8px 30px rgba(193,32,38,0.13); transform: translateY(-3px); }
+.info-card-icon {
+    width: 48px; height: 48px; min-width: 48px;
+    background: linear-gradient(135deg, #C12026, #ff4d4d);
+    border-radius: 12px; display: flex;
+    align-items: center; justify-content: center;
+}
+.info-card-icon i { font-size: 20px; color: #fff; }
+.info-card-body { flex: 1; }
+.info-card-body h3 {
+    font-size: 17px; font-weight: 700; color: #222;
+    margin: 0 0 8px; font-family: 'Nunito', sans-serif;
+}
+.info-card-body p { font-size: 14px; color: #555; line-height: 1.7; margin: 0; font-weight: 400; }
+
+/* ---- Section Background ---- */
+.section-main { padding: 50px 0 60px; background: #f8f9fa; }
+
+/* ---- Footer Improvements ---- */
+#footer { background: linear-gradient(135deg, #2d2d3a, #1a1a24); padding: 50px 0; }
+#footer h3 { color: #EE1C25; font-family: 'Nunito', sans-serif; font-size: 16px; font-weight: 700; margin-bottom: 15px; }
+#footer a { color: rgba(255,255,255,0.75); text-decoration: none; font-family: 'Nunito', sans-serif; font-size: 14px; display: block; margin-bottom: 6px; transition: color .2s; }
+#footer a:hover { color: #EE1C25; }
+#footer p { margin: 0; }
+#bootom-footer {
+    background: linear-gradient(90deg, #C12026, #8b0000);
+    padding: 14px; text-align: center;
+}
+#bootom-footer h4 { color: #fff; margin: 0; font-size: 14px; font-family: 'Nunito', sans-serif; font-weight: 600; }

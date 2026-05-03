@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About Us - IELTS Coaching Center</title>
+    <link href="css/bootstrap.css" rel="stylesheet" type="text/css">
+    <link href="css/style.css" rel="stylesheet" type="text/css">
+    <link href="css/animate.css" rel="stylesheet" type="text/css">
+    <link href="css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:400,600,700,800&subset=latin-ext" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=IM+Fell+Great+Primer:400,400i" rel="stylesheet">
+    <style>
+        /* ---- Hero Banner ---- */
+        #about-hero {
+            margin-top: 80px;
+            background: linear-gradient(135deg, rgba(193,32,38,0.92) 0%, rgba(0,0,0,0.85) 100%), url('image/education-548105_1920.jpg') center/cover no-repeat;
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+        .about-hero-content { color: #fff; }
+        .about-hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            border: 1px solid rgba(255,255,255,0.4);
+            color: #fff;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        .about-hero-content h1 {
+            font-size: 42px;
+            font-weight: 800;
+            color: #fff;
+            margin: 10px 0 12px;
+            font-family: 'Nunito', sans-serif;
+        }
+        .about-hero-content > p {
+            font-size: 16px;
+            color: rgba(255,255,255,0.85);
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+        .about-breadcrumb {
+            display: inline-flex;
+            background: rgba(255,255,255,0.12);
+            border-radius: 30px;
+            padding: 8px 20px;
+            margin: 0;
+        }
+        .about-breadcrumb li, .about-breadcrumb li a { color: rgba(255,255,255,0.85); font-size: 13px; }
+        .about-breadcrumb li.active { color: #fff; font-weight: 700; }
+        .about-breadcrumb > li + li:before { color: rgba(255,255,255,0.6); }
+
+        /* ---- Stats Bar ---- */
+        #stats-bar {
+            background: #fff;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            padding: 0;
+            position: relative;
+            z-index: 10;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 28px 15px;
+            border-right: 1px solid #f0f0f0;
+            transition: background .3s;
+        }
+        .stat-item:last-child { border-right: none; }
+        .stat-item:hover { background: #fef5f5; }
+        .stat-item i { font-size: 28px; color: #C12026; margin-bottom: 8px; display: block; }
+        .stat-item h3 { font-size: 28px; font-weight: 800; color: #222; margin: 0 0 4px; font-family: 'Nunito', sans-serif; }
+        .stat-item p { font-size: 13px; color: #777; margin: 0; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+
+        /* ---- Main Section ---- */
+        #aboutcoachingcenter002 {
+            padding: 50px 0 60px;
+            background: #f8f9fa;
+        }
+
+        /* ---- About Image ---- */
+        .about-img-wrap {
+            position: relative;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+        .about-img-wrap img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+            transition: transform .5s;
+        }
+        .about-img-wrap:hover img { transform: scale(1.03); }
+        .about-img-badge {
+            position: absolute;
+            bottom: 15px;
+            left: 15px;
+            background: #C12026;
+            color: #fff;
+            padding: 7px 16px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .about-img-badge i { margin-right: 5px; }
+
+        /* ---- Info Cards ---- */
+        .info-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+            padding: 25px;
+            margin-bottom: 22px;
+            display: flex;
+            gap: 18px;
+            transition: box-shadow .3s, transform .3s;
+        }
+        .info-card:hover { box-shadow: 0 8px 30px rgba(193,32,38,0.15); transform: translateY(-3px); }
+        .info-card-icon {
+            width: 50px;
+            height: 50px;
+            min-width: 50px;
+            background: linear-gradient(135deg, #C12026, #ff4d4d);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .info-card-icon i { font-size: 22px; color: #fff; }
+        .info-card-body { flex: 1; }
+        .info-card-body h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #222;
+            margin: 0 0 10px;
+            font-family: 'Nunito', sans-serif;
+        }
+        .info-card-body p { font-size: 14px; color: #555; line-height: 1.7; margin: 0; font-weight: 400; }
+
+        /* ---- Module Grid ---- */
+        .module-grid { display: flex; gap: 12px; margin-top: 15px; flex-wrap: wrap; }
+        .module-box {
+            flex: 1;
+            min-width: 130px;
+            background: #fef5f5;
+            border: 1px solid #fdd;
+            border-radius: 10px;
+            padding: 15px 12px;
+            text-align: center;
+            transition: background .3s, border-color .3s;
+        }
+        .module-box:hover { background: #C12026; border-color: #C12026; }
+        .module-box:hover i, .module-box:hover h4, .module-box:hover p { color: #fff; }
+        .module-box i { font-size: 24px; color: #C12026; margin-bottom: 8px; display: block; transition: color .3s; }
+        .module-box h4 { font-size: 13px; font-weight: 700; color: #333; margin: 0 0 6px; transition: color .3s; }
+        .module-box p { font-size: 12px; color: #666; margin: 0; line-height: 1.5; transition: color .3s; }
+
+        /* ---- Test Parts ---- */
+        .test-parts { display: flex; flex-wrap: wrap; gap: 10px; margin: 15px 0; }
+        .test-part {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 12px 15px;
+            flex: 1;
+            min-width: 160px;
+            border-left: 3px solid #C12026;
+        }
+        .test-part-icon { font-size: 20px; color: #C12026; }
+        .test-part strong { display: block; font-size: 13px; color: #333; }
+        .test-part span { font-size: 12px; color: #777; }
+        .total-time {
+            background: #fff3f3;
+            border: 1px solid #fdd;
+            border-radius: 8px;
+            padding: 10px 15px;
+            font-size: 14px;
+            color: #333;
+            margin: 10px 0 0;
+        }
+        .total-time i { color: #C12026; margin-right: 6px; }
+
+        /* ---- Sidebar ---- */
+        .sidebar-sticky { position: sticky; top: 90px; }
+
+        /* ---- Registration Card ---- */
+        .reg-card {
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+            overflow: hidden;
+            margin-bottom: 22px;
+        }
+        .reg-card-header {
+            background: linear-gradient(135deg, #C12026, #8b0000);
+            padding: 25px 20px;
+            text-align: center;
+            color: #fff;
+        }
+        .reg-card-header i { font-size: 30px; margin-bottom: 8px; display: block; }
+        .reg-card-header h4 { font-size: 20px; font-weight: 800; margin: 0 0 5px; font-family: 'Nunito', sans-serif; }
+        .reg-card-header p { font-size: 13px; color: rgba(255,255,255,0.8); margin: 0; }
+        .reg-card-body { padding: 22px 20px; }
+        .form-group-custom {
+            position: relative;
+            margin-bottom: 14px;
+        }
+        .form-group-custom i {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #C12026;
+            font-size: 14px;
+        }
+        .form-group-custom input {
+            width: 100%;
+            height: 42px;
+            border: 1.5px solid #e8e8e8;
+            border-radius: 8px;
+            padding: 0 12px 0 38px;
+            font-size: 13px;
+            color: #333;
+            transition: border-color .3s, box-shadow .3s;
+            outline: none;
+            font-family: 'Nunito', sans-serif;
+        }
+        .form-group-custom input:focus {
+            border-color: #C12026;
+            box-shadow: 0 0 0 3px rgba(193,32,38,0.1);
+        }
+        .reg-submit-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #C12026, #8b0000);
+            border: none;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: opacity .3s, transform .2s;
+            font-family: 'Nunito', sans-serif;
+            margin-top: 5px;
+        }
+        .reg-submit-btn:hover { opacity: .9; transform: translateY(-1px); }
+        .reg-submit-btn i { margin-left: 6px; }
+
+        /* ---- Why Choose Us ---- */
+        .why-card {
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+            padding: 22px 20px;
+        }
+        .why-card h4 {
+            font-size: 17px;
+            font-weight: 700;
+            color: #222;
+            margin: 0 0 15px;
+            font-family: 'Nunito', sans-serif;
+        }
+        .why-card h4 i { color: #C12026; margin-right: 6px; }
+        .why-list { list-style: none; padding: 0; margin: 0; }
+        .why-list li {
+            padding: 9px 0;
+            border-bottom: 1px solid #f5f5f5;
+            font-size: 14px;
+            color: #444;
+            font-weight: 600;
+        }
+        .why-list li:last-child { border-bottom: none; }
+        .why-list li i { color: #C12026; margin-right: 8px; }
+    </style>
+</head>
+
+<body>
+    <section id="top-menu">
+        <nav class="navbar navbar-default navbar-fixed-top">
+            <div class="container">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="#"><img src="image/ielts.png" alt="IELTS Logo"></a>
+                </div>
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">About us <span class="caret"></span></a>
+                            <ul class="dropdown-menu animated bounceInLeft">
+                                <li><a href="AboutCoachingC.html">About Our Coaching</a></li>
+                                <li><a href="our_values.html">Our Values</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="our_team.html">Our Team</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Course <span class="caret"></span></a>
+                            <ul class="dropdown-menu animated bounceInLeft">
+                                <li><a href="course_secoundary.html">IELTS</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="FAQ.html">FAQ</a></li>
+                        <li><a href="contact_us.html">Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <!-- Hero Banner -->
+    <section id="about-hero">
+        <div class="container">
+            <div class="about-hero-content animated fadeInDown">
+                <span class="about-hero-badge"><i class="fa fa-graduation-cap"></i> &nbsp;About Us</span>
+                <h1>About IELTS Coaching</h1>
+                <p>Empowering students worldwide with world-class IELTS preparation</p>
+                <ol class="breadcrumb about-breadcrumb">
+                    <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+                    <li class="active">About Our Coaching</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section id="stats-bar">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-3 col-sm-6 stat-item">
+                    <i class="fa fa-users"></i>
+                    <h3>5000+</h3>
+                    <p>Students Trained</p>
+                </div>
+                <div class="col-md-3 col-sm-6 stat-item">
+                    <i class="fa fa-trophy"></i>
+                    <h3>95%</h3>
+                    <p>Success Rate</p>
+                </div>
+                <div class="col-md-3 col-sm-6 stat-item">
+                    <i class="fa fa-star"></i>
+                    <h3>10+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="col-md-3 col-sm-6 stat-item">
+                    <i class="fa fa-globe"></i>
+                    <h3>50+</h3>
+                    <p>Countries Reached</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section id="aboutcoachingcenter002">
+        <div class="container">
+            <div class="row">
+                <!-- Left Column -->
+                <div class="col-md-8">
+
+                    <!-- Hero Image -->
+                    <div class="about-img-wrap animated fadeInLeft">
+                        <img src="image/1495314857081.jpg" alt="IELTS Coaching Center">
+                        <div class="about-img-badge"><i class="fa fa-check-circle"></i> Certified Center</div>
+                    </div>
+
+                    <!-- Intro -->
+                    <div class="info-card animated fadeInUp">
+                        <div class="info-card-icon"><i class="fa fa-book"></i></div>
+                        <div class="info-card-body">
+                            <h3>Empowering Masses Through Quality Education</h3>
+                            <p>The International English Language Testing System (IELTS) is an international standardized test of English language proficiency for non-native English language speakers. It is jointly managed by the British Council, IDP: IELTS Australia and Cambridge Assessment English.</p>
+                        </div>
+                    </div>
+
+                    <!-- IELTS Modules -->
+                    <div class="info-card animated fadeInUp">
+                        <div class="info-card-icon"><i class="fa fa-info-circle"></i></div>
+                        <div class="info-card-body">
+                            <h3>IELTS Information</h3>
+                            <p>There are two main modules of the IELTS, plus a separate Life Skills test offered by IELTS test partners.</p>
+                            <div class="module-grid">
+                                <div class="module-box">
+                                    <i class="fa fa-university"></i>
+                                    <h4>Academic Module</h4>
+                                    <p>For university enrollment and professional registration in English-speaking countries.</p>
+                                </div>
+                                <div class="module-box">
+                                    <i class="fa fa-briefcase"></i>
+                                    <h4>General Training</h4>
+                                    <p>For work experience, non-academic training, or immigration purposes.</p>
+                                </div>
+                                <div class="module-box">
+                                    <i class="fa fa-heart"></i>
+                                    <h4>Life Skills</h4>
+                                    <p>For proving speaking &amp; listening skills at CEFR levels A1 or B1 for UK visa applications.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Test Structure -->
+                    <div class="info-card animated fadeInUp">
+                        <div class="info-card-icon"><i class="fa fa-clock-o"></i></div>
+                        <div class="info-card-body">
+                            <h3>Test Structure</h3>
+                            <div class="test-parts">
+                                <div class="test-part">
+                                    <span class="test-part-icon"><i class="fa fa-headphones"></i></span>
+                                    <div>
+                                        <strong>Listening</strong>
+                                        <span>30 min + 10 min transfer</span>
+                                    </div>
+                                </div>
+                                <div class="test-part">
+                                    <span class="test-part-icon"><i class="fa fa-book"></i></span>
+                                    <div>
+                                        <strong>Reading</strong>
+                                        <span>60 minutes</span>
+                                    </div>
+                                </div>
+                                <div class="test-part">
+                                    <span class="test-part-icon"><i class="fa fa-pencil"></i></span>
+                                    <div>
+                                        <strong>Writing</strong>
+                                        <span>60 minutes</span>
+                                    </div>
+                                </div>
+                                <div class="test-part">
+                                    <span class="test-part-icon"><i class="fa fa-microphone"></i></span>
+                                    <div>
+                                        <strong>Speaking</strong>
+                                        <span>11-14 minutes</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="total-time"><i class="fa fa-clock-o"></i> Total Test Time: <strong>2 hours 45 minutes</strong></p>
+                        </div>
+                    </div>
+
+                    <!-- Exam Uses -->
+                    <div class="info-card animated fadeInUp">
+                        <div class="info-card-icon"><i class="fa fa-globe"></i></div>
+                        <div class="info-card-body">
+                            <h3>IELTS Exam Uses</h3>
+                            <p>IELTS Academic and General Training cover the full range of abilities from non-user to expert user. The Academic version is for test takers seeking tertiary education or professional registration. The General Training version is for those wanting to work, train, study at secondary school, or migrate to an English-speaking country.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-md-4">
+                    <div class="sidebar-sticky">
+
+                        <!-- Registration Card -->
+                        <div class="reg-card animated fadeInRight">
+                            <div class="reg-card-header">
+                                <i class="fa fa-edit"></i>
+                                <h4>Book a Free Demo</h4>
+                                <p>Start your IELTS journey today</p>
+                            </div>
+                            <div class="reg-card-body">
+                                <form>
+                                    <div class="form-group-custom">
+                                        <i class="fa fa-user"></i>
+                                        <input type="text" placeholder="First Name" autocomplete="given-name">
+                                    </div>
+                                    <div class="form-group-custom">
+                                        <i class="fa fa-user"></i>
+                                        <input type="text" placeholder="Last Name" autocomplete="family-name">
+                                    </div>
+                                    <div class="form-group-custom">
+                                        <i class="fa fa-envelope"></i>
+                                        <input type="email" placeholder="Email Address" autocomplete="email">
+                                    </div>
+                                    <div class="form-group-custom">
+                                        <i class="fa fa-phone"></i>
+                                        <input type="tel" placeholder="Mobile Number" autocomplete="tel">
+                                    </div>
+                                    <button type="button" class="reg-submit-btn">Register Now &nbsp;<i class="fa fa-arrow-right"></i></button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <!-- Why Choose Us -->
+                        <div class="why-card animated fadeInRight">
+                            <h4><i class="fa fa-star"></i> Why Choose Us?</h4>
+                            <ul class="why-list">
+                                <li><i class="fa fa-check"></i> Expert certified trainers</li>
+                                <li><i class="fa fa-check"></i> Small batch sizes</li>
+                                <li><i class="fa fa-check"></i> Mock tests every week</li>
+                                <li><i class="fa fa-check"></i> Flexible timings</li>
+                                <li><i class="fa fa-check"></i> Personalised feedback</li>
+                                <li><i class="fa fa-check"></i> Study material included</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="f-003">
+                        <h3>Contact</h3>
+                        <a href="#"><p>Harshith B</p></a>
+                        <a href="#"><p>Tanya P Prasad</p></a>
+                        <a href="#"><p>Varshini R</p></a>
+                        <a href="#"><p>+91 9845776155</p></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="f-004">
+                        <h3>Students Zone</h3>
+                        <a href="FAQ.html"><p>FAQ</p></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="bootom-footer">
+        <h4>&copy; Copyright IELTS Coaching Center 2024</h4>
+    </section>
+
+    <script src="js/jquery-3.1.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script src="js/isotape.function.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

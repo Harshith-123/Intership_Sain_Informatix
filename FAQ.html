@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FAQ - IELTS Coaching Center</title>
+    <link href="css/bootstrap.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/animate.css" rel="stylesheet">
+    <link href="css/font-awesome.min.css" rel="stylesheet">
+    <link href="css/global.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:400,600,700,800&subset=latin-ext" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=IM+Fell+Great+Primer:400,400i" rel="stylesheet">
+    <style>
+        .faq-section-title { margin-bottom: 28px; }
+        .faq-section-title h3 {
+            font-size: 20px; font-weight: 800; color: #222;
+            display: flex; align-items: center; gap: 10px; margin: 0 0 5px;
+        }
+        .faq-section-title h3 i { color: #C12026; }
+        .faq-section-title p { font-size: 13px; color: #888; margin: 0; }
+
+        .faq-accordion { margin-bottom: 30px; }
+        .faq-item {
+            background: #fff; border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+            margin-bottom: 10px; overflow: hidden;
+            border: 1px solid #f0f0f0; transition: box-shadow .3s;
+        }
+        .faq-item.open { box-shadow: 0 5px 20px rgba(193,32,38,0.12); border-color: #fdd; }
+        .faq-question {
+            padding: 16px 20px; cursor: pointer;
+            display: flex; align-items: center; justify-content: space-between;
+            font-size: 14px; font-weight: 700; color: #333;
+            transition: background .2s;
+        }
+        .faq-question:hover { background: #fef5f5; }
+        .faq-item.open .faq-question { background: #fef5f5; color: #C12026; }
+        .faq-question .faq-num {
+            width: 28px; height: 28px; min-width: 28px;
+            background: #fef0f0; color: #C12026; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 12px; font-weight: 800; margin-right: 12px;
+        }
+        .faq-item.open .faq-question .faq-num { background: #C12026; color: #fff; }
+        .faq-question-text { flex: 1; }
+        .faq-toggle { font-size: 14px; color: #C12026; transition: transform .3s; }
+        .faq-item.open .faq-toggle { transform: rotate(45deg); }
+        .faq-answer {
+            padding: 0 20px 0 60px; max-height: 0;
+            overflow: hidden; transition: max-height .35s ease, padding .3s;
+            font-size: 13px; color: #555; line-height: 1.7;
+        }
+        .faq-item.open .faq-answer { max-height: 200px; padding: 0 20px 16px 60px; }
+    </style>
+</head>
+<body>
+    <section id="top-menu">
+        <nav class="navbar navbar-default navbar-fixed-top">
+            <div class="container">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="index.html"><img src="image/ielts.png" alt="IELTS Logo"></a>
+                </div>
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">About us <span class="caret"></span></a>
+                            <ul class="dropdown-menu animated bounceInLeft">
+                                <li><a href="AboutCoachingC.html">About Our Coaching</a></li>
+                                <li><a href="our_values.html">Our Values</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="our_team.html">Our Team</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Course <span class="caret"></span></a>
+                            <ul class="dropdown-menu animated bounceInLeft">
+                                <li><a href="course_secoundary.html">IELTS</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="FAQ.html">FAQ</a></li>
+                        <li><a href="contact_us.html">Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <!-- Hero -->
+    <div class="page-hero">
+        <div class="container">
+            <div class="animated fadeInDown">
+                <span class="page-hero-badge"><i class="fa fa-question-circle"></i> &nbsp;FAQ</span>
+                <h1>Frequently Asked Questions</h1>
+                <p>Everything you need to know about IELTS Coaching Center</p>
+                <ol class="breadcrumb">
+                    <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+                    <li class="active">FAQ</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Content -->
+    <section class="section-main">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="faq-section-title">
+                        <h3><i class="fa fa-graduation-cap"></i> Student FAQs</h3>
+                        <p>Click on a question to reveal the answer</p>
+                    </div>
+
+                    <div class="faq-accordion">
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span class="faq-num">1</span>
+                                <span class="faq-question-text">I am willing to join IELTS Coaching but I can't come on weekdays. What should I do?</span>
+                                <i class="fa fa-plus faq-toggle"></i>
+                            </div>
+                            <div class="faq-answer">We offer flexible weekend batches specifically designed for students and working professionals who cannot attend on weekdays. Contact us to know the current weekend batch schedule and timings.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span class="faq-num">2</span>
+                                <span class="faq-question-text">What if I want to attend classes in other tuition centers as well along with IELTS Coaching?</span>
+                                <i class="fa fa-plus faq-toggle"></i>
+                            </div>
+                            <div class="faq-answer">We have no restrictions on attending other coaching centers. Our flexible batch timings are designed to accommodate students with multiple commitments. We focus on delivering quality IELTS preparation regardless.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span class="faq-num">3</span>
+                                <span class="faq-question-text">How is IELTS Coaching better than Home Tuition?</span>
+                                <i class="fa fa-plus faq-toggle"></i>
+                            </div>
+                            <div class="faq-answer">Our coaching center provides a structured learning environment, peer interaction, regular mock tests, digital tools, and expert faculty - all of which are difficult to replicate with home tuition. You also benefit from group discussions and competitive practice.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span class="faq-num">4</span>
+                                <span class="faq-question-text">Which classes does IELTS Coaching teach and which board?</span>
+                                <i class="fa fa-plus faq-toggle"></i>
+                            </div>
+                            <div class="faq-answer">We specialise in IELTS preparation for both Academic and General Training modules. Our courses are suitable for students and professionals targeting universities, immigration, or work opportunities in English-speaking countries.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span class="faq-num">5</span>
+                                <span class="faq-question-text">How will IELTS Coaching help clear my doubts other than the regular classes?</span>
+                                <i class="fa fa-plus faq-toggle"></i>
+                            </div>
+                            <div class="faq-answer">We offer live online doubt-clearing sessions twice a month, recorded lectures for self-study, and a web-based portal accessible anytime. Our faculty is also available for one-on-one doubt sessions on request.</div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question">
+                                <span class="faq-num">6</span>
+                                <span class="faq-question-text">Will I have to get my own books to the center?</span>
+                                <i class="fa fa-plus faq-toggle"></i>
+                            </div>
+                            <div class="faq-answer">No. All study material, including books, e-books, and practice assignments, is provided by us as part of the course fee. You do not need to purchase any additional books separately.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-md-4">
+                    <div class="sidebar-sticky">
+                        <div class="reg-card">
+                            <div class="reg-card-header">
+                                <i class="fa fa-edit"></i>
+                                <h4>Book a Free Demo</h4>
+                                <p>Start your IELTS journey today</p>
+                            </div>
+                            <div class="reg-card-body">
+                                <form>
+                                    <div class="form-group-custom"><i class="fa fa-user"></i><input type="text" placeholder="First Name" autocomplete="given-name"></div>
+                                    <div class="form-group-custom"><i class="fa fa-user"></i><input type="text" placeholder="Last Name" autocomplete="family-name"></div>
+                                    <div class="form-group-custom"><i class="fa fa-envelope"></i><input type="email" placeholder="Email Address" autocomplete="email"></div>
+                                    <div class="form-group-custom"><i class="fa fa-phone"></i><input type="tel" placeholder="Mobile Number" autocomplete="tel"></div>
+                                    <button type="button" class="reg-submit-btn">Register Now &nbsp;<i class="fa fa-arrow-right"></i></button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="why-card">
+                            <h4><i class="fa fa-star"></i> Still Have Questions?</h4>
+                            <ul class="why-list">
+                                <li><i class="fa fa-phone"></i> Call: +91 9845776155</li>
+                                <li><i class="fa fa-envelope"></i> ourcoaching@gmail.com</li>
+                                <li><i class="fa fa-map-marker"></i> IELTS Learning, Mysore</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="f-003">
+                        <h3><i class="fa fa-map-marker" style="margin-right:6px"></i>Contact</h3>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Harshith B</a>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Tanya P Prasad</a>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Varshini R</a>
+                        <a href="tel:+919845776155"><i class="fa fa-phone" style="margin-right:6px;color:#C12026"></i>+91 9845776155</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="f-004">
+                        <h3><i class="fa fa-link" style="margin-right:6px"></i>Quick Links</h3>
+                        <a href="AboutCoachingC.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>About Coaching</a>
+                        <a href="course_secoundary.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>IELTS Course</a>
+                        <a href="contact_us.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="bootom-footer"><h4>&copy; Copyright IELTS Coaching Center 2024</h4></section>
+
+    <script src="js/jquery-3.1.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.faq-question').click(function () {
+                var item = $(this).closest('.faq-item');
+                $('.faq-item').not(item).removeClass('open');
+                item.toggleClass('open');
+            });
+        });
+    </script>
+</body>
+</html>

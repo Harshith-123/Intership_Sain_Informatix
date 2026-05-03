@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us - IELTS Coaching Center</title>
+    <link href="css/bootstrap.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/animate.css" rel="stylesheet">
+    <link href="css/font-awesome.min.css" rel="stylesheet">
+    <link href="css/global.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:400,600,700,800&subset=latin-ext" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=IM+Fell+Great+Primer:400,400i" rel="stylesheet">
+    <style>
+        .contact-info-card {
+            background: #fff; border-radius: 14px; padding: 28px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.07); margin-bottom: 20px;
+        }
+        .contact-info-card h3 { font-size: 18px; font-weight: 700; color: #222; margin: 0 0 18px; }
+        .contact-info-card h3 i { color: #C12026; margin-right: 8px; }
+
+        .contact-item { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 16px; }
+        .contact-item:last-child { margin-bottom: 0; }
+        .contact-item-icon {
+            width: 42px; height: 42px; min-width: 42px;
+            background: #fef0f0; border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .contact-item-icon i { font-size: 16px; color: #C12026; }
+        .contact-item-text strong { display: block; font-size: 13px; color: #333; font-weight: 700; }
+        .contact-item-text span { font-size: 13px; color: #777; }
+
+        .social-links { display: flex; gap: 10px; margin-top: 5px; }
+        .social-link {
+            width: 42px; height: 42px; border-radius: 10px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 18px; color: #fff; text-decoration: none;
+            transition: transform .2s, opacity .2s;
+        }
+        .social-link:hover { transform: translateY(-3px); opacity: .85; color: #fff; text-decoration: none; }
+        .social-link.fb { background: #3b5998; }
+        .social-link.tw { background: #1da1f2; }
+        .social-link.li { background: #0077b5; }
+        .social-link.gp { background: #dd4b39; }
+
+        .feedback-card {
+            background: #fff; border-radius: 14px; padding: 30px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+        }
+        .feedback-card h3 { font-size: 20px; font-weight: 700; color: #222; margin: 0 0 22px; }
+        .feedback-card h3 i { color: #C12026; margin-right: 8px; }
+        .feedback-field { position: relative; margin-bottom: 16px; }
+        .feedback-field i {
+            position: absolute; left: 14px; top: 14px;
+            color: #C12026; font-size: 14px;
+        }
+        .feedback-field input,
+        .feedback-field textarea {
+            width: 100%; border: 1.5px solid #e8e8e8; border-radius: 10px;
+            padding: 12px 14px 12px 40px; font-size: 14px; color: #333;
+            font-family: 'Nunito', sans-serif; outline: none;
+            transition: border-color .3s, box-shadow .3s;
+        }
+        .feedback-field textarea { height: 110px; resize: none; padding-top: 12px; }
+        .feedback-field input:focus,
+        .feedback-field textarea:focus {
+            border-color: #C12026;
+            box-shadow: 0 0 0 3px rgba(193,32,38,0.1);
+        }
+        .feedback-submit {
+            width: 100%; padding: 13px;
+            background: linear-gradient(135deg, #C12026, #8b0000);
+            border: none; border-radius: 10px; color: #fff;
+            font-size: 15px; font-weight: 700; cursor: pointer;
+            font-family: 'Nunito', sans-serif; transition: opacity .3s, transform .2s;
+        }
+        .feedback-submit:hover { opacity: .88; transform: translateY(-1px); }
+    </style>
+</head>
+<body>
+    <section id="top-menu">
+        <nav class="navbar navbar-default navbar-fixed-top">
+            <div class="container">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="index.html"><img src="image/ielts.png" alt="IELTS Logo"></a>
+                </div>
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">About us <span class="caret"></span></a>
+                            <ul class="dropdown-menu animated bounceInLeft">
+                                <li><a href="AboutCoachingC.html">About Our Coaching</a></li>
+                                <li><a href="our_values.html">Our Values</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="our_team.html">Our Team</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Course <span class="caret"></span></a>
+                            <ul class="dropdown-menu animated bounceInLeft">
+                                <li><a href="course_secoundary.html">IELTS</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="FAQ.html">FAQ</a></li>
+                        <li><a href="contact_us.html">Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <!-- Hero -->
+    <div class="page-hero">
+        <div class="container">
+            <div class="animated fadeInDown">
+                <span class="page-hero-badge"><i class="fa fa-envelope"></i> &nbsp;Contact</span>
+                <h1>Get In Touch</h1>
+                <p>We'd love to hear from you - reach out for admissions, queries, or feedback</p>
+                <ol class="breadcrumb">
+                    <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+                    <li class="active">Contact Us</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Content -->
+    <section class="section-main">
+        <div class="container">
+            <div class="row">
+                <!-- Left: Info -->
+                <div class="col-md-5">
+                    <div class="contact-info-card animated fadeInLeft">
+                        <h3><i class="fa fa-map-marker"></i>Our Location</h3>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa fa-building"></i></div>
+                            <div class="contact-item-text">
+                                <strong>IELTS Learning Mysore</strong>
+                                <span>Mysore, Karnataka, India</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa fa-envelope"></i></div>
+                            <div class="contact-item-text">
+                                <strong>Email Us</strong>
+                                <span>ourcoaching@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa fa-phone"></i></div>
+                            <div class="contact-item-text">
+                                <strong>Call Us</strong>
+                                <span>+91 9845776155</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon"><i class="fa fa-clock-o"></i></div>
+                            <div class="contact-item-text">
+                                <strong>Working Hours</strong>
+                                <span>Mon - Sat: 9:00 AM - 7:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card animated fadeInLeft">
+                        <h3><i class="fa fa-share-alt"></i>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link fb"><i class="fa fa-facebook"></i></a>
+                            <a href="#" class="social-link tw"><i class="fa fa-twitter"></i></a>
+                            <a href="#" class="social-link li"><i class="fa fa-linkedin"></i></a>
+                            <a href="#" class="social-link gp"><i class="fa fa-google-plus"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Feedback Form -->
+                <div class="col-md-7">
+                    <div class="feedback-card animated fadeInRight">
+                        <h3><i class="fa fa-paper-plane"></i>Send Us a Message</h3>
+                        <form>
+                            <div class="row">
+                                <div class="col-sm-6">
+                                    <div class="feedback-field">
+                                        <i class="fa fa-user"></i>
+                                        <input type="text" placeholder="Your Name" autocomplete="name">
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="feedback-field">
+                                        <i class="fa fa-phone"></i>
+                                        <input type="tel" placeholder="Phone Number" autocomplete="tel">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="feedback-field">
+                                <i class="fa fa-envelope"></i>
+                                <input type="email" placeholder="Email Address" autocomplete="email">
+                            </div>
+                            <div class="feedback-field">
+                                <i class="fa fa-tag"></i>
+                                <input type="text" placeholder="Subject">
+                            </div>
+                            <div class="feedback-field">
+                                <i class="fa fa-comment" style="top:14px"></i>
+                                <textarea placeholder="Your message..."></textarea>
+                            </div>
+                            <button type="button" class="feedback-submit">
+                                <i class="fa fa-paper-plane"></i> &nbsp;Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="f-003">
+                        <h3><i class="fa fa-map-marker" style="margin-right:6px"></i>Contact</h3>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Harshith B</a>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Tanya P Prasad</a>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Varshini R</a>
+                        <a href="tel:+919845776155"><i class="fa fa-phone" style="margin-right:6px;color:#C12026"></i>+91 9845776155</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="f-004">
+                        <h3><i class="fa fa-link" style="margin-right:6px"></i>Quick Links</h3>
+                        <a href="AboutCoachingC.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>About Coaching</a>
+                        <a href="course_secoundary.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>IELTS Course</a>
+                        <a href="FAQ.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>FAQ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="bootom-footer"><h4>&copy; Copyright IELTS Coaching Center 2024</h4></section>
+
+    <script src="js/jquery-3.1.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

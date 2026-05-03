@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Our Team - IELTS Coaching Center</title>
+    <link href="css/bootstrap.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/animate.css" rel="stylesheet">
+    <link href="css/font-awesome.min.css" rel="stylesheet">
+    <link href="css/global.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Nunito:400,600,700,800&subset=latin-ext" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=IM+Fell+Great+Primer:400,400i" rel="stylesheet">
+    <style>
+        .team-card {
+            background: #fff; border-radius: 16px; overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: all .35s; margin-bottom: 28px;
+        }
+        .team-card:hover { transform: translateY(-7px); box-shadow: 0 14px 40px rgba(193,32,38,0.15); }
+        .team-card-img { position: relative; overflow: hidden; }
+        .team-card-img img { width: 100%; height: 300px; object-fit: cover; object-position: top; transition: transform .5s; }
+        .team-card:hover .team-card-img img { transform: scale(1.05); }
+        .team-card-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(193,32,38,0.9) 0%, transparent 60%);
+            opacity: 0; transition: opacity .35s;
+            display: flex; align-items: flex-end; padding: 20px;
+        }
+        .team-card:hover .team-card-overlay { opacity: 1; }
+        .team-card-overlay p { color: #fff; font-size: 13px; line-height: 1.6; margin: 0; }
+        .team-card-body { padding: 20px 22px; }
+        .team-card-body h4 { font-size: 18px; font-weight: 800; color: #222; margin: 0 0 4px; }
+        .team-card-body .role {
+            display: inline-block; background: #fef0f0; color: #C12026;
+            padding: 3px 12px; border-radius: 20px; font-size: 11px;
+            font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;
+        }
+        .team-card-body .qual { font-size: 13px; color: #777; margin: 0; }
+        .team-card-body .qual i { color: #C12026; margin-right: 5px; }
+
+        .section-title { text-align: center; margin-bottom: 45px; }
+        .section-title .title-badge {
+            display: inline-block; background: #fef0f0; color: #C12026;
+            padding: 5px 18px; border-radius: 30px; font-size: 12px;
+            font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 10px;
+        }
+        .section-title h2 { font-size: 32px; font-weight: 800; color: #222; margin: 0 0 10px; }
+        .section-title p { font-size: 15px; color: #666; max-width: 500px; margin: 0 auto; }
+    </style>
+</head>
+<body>
+    <section id="top-menu">
+        <nav class="navbar navbar-default navbar-fixed-top">
+            <div class="container">
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+                    </button>
+                    <a class="navbar-brand" href="index.html"><img src="image/ielts.png" alt="IELTS Logo"></a>
+                </div>
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">About us <span class="caret"></span></a>
+                            <ul class="dropdown-menu animated bounceInLeft">
+                                <li><a href="AboutCoachingC.html">About Our Coaching</a></li>
+                                <li><a href="our_values.html">Our Values</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="our_team.html">Our Team</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Course <span class="caret"></span></a>
+                            <ul class="dropdown-menu animated bounceInLeft">
+                                <li><a href="course_secoundary.html">IELTS</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="FAQ.html">FAQ</a></li>
+                        <li><a href="contact_us.html">Contact us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <!-- Hero -->
+    <div class="page-hero">
+        <div class="container">
+            <div class="animated fadeInDown">
+                <span class="page-hero-badge"><i class="fa fa-users"></i> &nbsp;Our Team</span>
+                <h1>Meet Our Expert Faculty</h1>
+                <p>Certified, experienced, and passionate about your IELTS success</p>
+                <ol class="breadcrumb">
+                    <li><a href="index.html"><i class="fa fa-home"></i> Home</a></li>
+                    <li class="active">Our Team</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+    <!-- Team Section -->
+    <section class="section-main">
+        <div class="container">
+            <div class="section-title">
+                <span class="title-badge"><i class="fa fa-star"></i> &nbsp;Faculty</span>
+                <h2>Our Dedicated Instructors</h2>
+                <p>Hover over a card to read about each instructor's background.</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="team-card animated fadeInUp">
+                        <div class="team-card-img">
+                            <img src="image/harshith pic.jpg" alt="Harshith B">
+                            <div class="team-card-overlay">
+                                <p>Harshith teaches across centres for IELTS. He has been responsible for helping build the IELTS department from inception. He has vast teaching experience of more than 18 years.</p>
+                            </div>
+                        </div>
+                        <div class="team-card-body">
+                            <h4>Harshith B</h4>
+                            <span class="role">Dean &amp; HOD - IELTS</span>
+                            <p class="qual"><i class="fa fa-graduation-cap"></i>CAIIB(I), B.Sc, M.Sc</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card animated fadeInUp">
+                        <div class="team-card-img">
+                            <img src="image/tanya pic.jpg" alt="Tanya P Prasad">
+                            <div class="team-card-overlay">
+                                <p>Tanya teaches across centres for IELTS. She has been responsible for helping build the department from inception. Associated with St Paul's and Amity International.</p>
+                            </div>
+                        </div>
+                        <div class="team-card-body">
+                            <h4>Tanya P Prasad</h4>
+                            <span class="role">Dean &amp; HOD - IELTS</span>
+                            <p class="qual"><i class="fa fa-graduation-cap"></i>CAIIB(I), B.Sc, M.Sc</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card animated fadeInUp">
+                        <div class="team-card-img">
+                            <img src="image/varshini pic.jpg" alt="Varshini R">
+                            <div class="team-card-overlay">
+                                <p>Varshini teaches across centres for IELTS. She is the centre principal for multiple locations and has vast teaching experience of more than 18 years.</p>
+                            </div>
+                        </div>
+                        <div class="team-card-body">
+                            <h4>Varshini R</h4>
+                            <span class="role">Program Head</span>
+                            <p class="qual"><i class="fa fa-graduation-cap"></i>CAIIB(I), B.Sc, M.Sc</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar Registration -->
+            <div class="row" style="margin-top:20px">
+                <div class="col-md-5 col-md-offset-7">
+                    <div class="reg-card">
+                        <div class="reg-card-header">
+                            <i class="fa fa-edit"></i>
+                            <h4>Book a Free Demo</h4>
+                            <p>Start your IELTS journey today</p>
+                        </div>
+                        <div class="reg-card-body">
+                            <form>
+                                <div class="form-group-custom"><i class="fa fa-user"></i><input type="text" placeholder="First Name" autocomplete="given-name"></div>
+                                <div class="form-group-custom"><i class="fa fa-user"></i><input type="text" placeholder="Last Name" autocomplete="family-name"></div>
+                                <div class="form-group-custom"><i class="fa fa-envelope"></i><input type="email" placeholder="Email Address" autocomplete="email"></div>
+                                <div class="form-group-custom"><i class="fa fa-phone"></i><input type="tel" placeholder="Mobile Number" autocomplete="tel"></div>
+                                <button type="button" class="reg-submit-btn">Register Now &nbsp;<i class="fa fa-arrow-right"></i></button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="f-003">
+                        <h3><i class="fa fa-map-marker" style="margin-right:6px"></i>Contact</h3>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Harshith B</a>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Tanya P Prasad</a>
+                        <a href="#"><i class="fa fa-user" style="margin-right:6px;color:#C12026"></i>Varshini R</a>
+                        <a href="tel:+919845776155"><i class="fa fa-phone" style="margin-right:6px;color:#C12026"></i>+91 9845776155</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="f-004">
+                        <h3><i class="fa fa-link" style="margin-right:6px"></i>Quick Links</h3>
+                        <a href="AboutCoachingC.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>About Coaching</a>
+                        <a href="course_secoundary.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>IELTS Course</a>
+                        <a href="FAQ.html"><i class="fa fa-angle-right" style="margin-right:6px"></i>FAQ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="bootom-footer"><h4>&copy; Copyright IELTS Coaching Center 2024</h4></section>
+
+    <script src="js/jquery-3.1.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
